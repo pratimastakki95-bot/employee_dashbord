@@ -1,0 +1,94 @@
+.accordion {
+  width: 400px;
+  margin: 20px auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.accordion-header {
+  width: 100%;
+  padding: 12px;
+  background: #f7f7f7;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.accordion-header:hover {
+  background: #eaeaea;
+}
+
+.accordion-content {
+  padding: 12px;
+  background: #fff;
+}
+/* //leap year */
+.leap-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.leap-container h2 {
+  margin-bottom: 20px;
+}
+
+.leap-container input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background: #007bff;
+  color: #fff;
+}
+
+button.reset {
+  background: #6c757d;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.result {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .leap-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+}
